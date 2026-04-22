@@ -19,7 +19,7 @@ pip install -r requirements.txt
 ### Step 3 — Set your API key
 ```bash
 # Windows
-set GROQ_API_KEY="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"
+set GROQ_API_KEY=your-groq-api-key-here
 
 # Mac/Linux
 export GROQ_API_KEY=your-groq-key
