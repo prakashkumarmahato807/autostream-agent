@@ -1,0 +1,22 @@
+{
+  "plans": [
+    {
+      "name": "Basic Plan",
+      "price": "$29/month",
+      "videos": "10 videos/month",
+      "resolution": "720p",
+      "features": ["Basic editing tools", "720p export"]
+    },
+    {
+      "name": "Pro Plan",
+      "price": "$79/month",
+      "videos": "Unlimited videos",
+      "resolution": "4K",
+      "features": ["AI captions", "4K export", "Unlimited videos", "24/7 support"]
+    }
+  ],
+  "policies": [
+    "No refunds after 7 days of purchase.",
+    "24/7 support is available only on the Pro plan."
+  ]
+}
